@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "422547937466",
+    "project_id": "testfirebase-f4a5c",
+    "storage_bucket": "testfirebase-f4a5c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:422547937466:android:5c4983dca68588967e8a83",
+        "android_client_info": {
+          "package_name": "com.example.app_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZADvVsLBifN7hzjXHkYBY4uzXFIle2tU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:422547937466:android:a834780855ae20e37e8a83",
+        "android_client_info": {
+          "package_name": "com.example.test_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZADvVsLBifN7hzjXHkYBY4uzXFIle2tU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
